@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.13" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Modules\Identity\Application\" />
+    <Folder Include="Modules\Identity\Application\Validators\" />
+    <Folder Include="Modules\Identity\Application\DTOs\" />
+    <Folder Include="Modules\Identity\Application\Services\" />
+    <Folder Include="Modules\Prediction\" />
+    <Folder Include="Modules\Decision\" />
+    <Folder Include="Modules\Reporting\" />
+    <Folder Include="Modules\Ingestion\" />
+    <Folder Include="Shared\Common\" />
+    <Folder Include="Shared\Exceptions\" />
+    <Folder Include="Shared\Extensions\" />
+    <Folder Include="Shared\Middleware\" />
+  </ItemGroup>
+
+</Project>
