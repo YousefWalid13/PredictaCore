@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("predictaCore")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d36bbf8217bf9e9f96bc87323d01a95c55da5ed7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b303524c2db8ef543a70a8b0ab0f750f3dee94a5")]
 [assembly: System.Reflection.AssemblyProductAttribute("predictaCore")]
 [assembly: System.Reflection.AssemblyTitleAttribute("predictaCore")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
